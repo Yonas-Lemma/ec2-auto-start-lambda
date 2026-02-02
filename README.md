@@ -29,20 +29,5 @@ This AWS Lambda function automatically starts all stopped EC2 instances in your 
 3. For each instance in the `stopped` state, it calls the `start()` method.
 4. Logs the outcome for monitoring and troubleshooting.
 
----
 
-## Prerequisites
 
-- AWS account with permissions to create and run Lambda functions.
-- Lambda execution role with the following permissions:
-  - `ec2:DescribeInstances`
-  - `ec2:StartInstances`
-  - `logs:CreateLogGroup`
-  - `logs:CreateLogStream`
-  - `logs:PutLogEvents`
-
----
-
-## Deployment Steps
-
-1. Create an IAM 
